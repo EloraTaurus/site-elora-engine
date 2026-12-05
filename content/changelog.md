@@ -37,7 +37,7 @@
 
 - Restore the Explore menu label and search public guide headings and prose alongside titles and descriptions.
 - Add 12 named classical/statistical and non-neural method entries from the Engineering method catalogue, linked to their descriptions in Elora Learning. Keep statistical learning, deterministic scoring and symbolic methods distinct; catalogue inclusion does not establish live enablement or effectiveness.
-- Add a public-only index refresh/check helper. This static website update is prepared locally for deployment.
+- Add a public-only index refresh/check helper. This static website update awaits deployment.
 
 ## 2026-10-28 — Observatory Light public website preview
 
@@ -67,7 +67,7 @@
 - Rename All Pages to Explore, add Home and use matching line icons across the main site, Public Dashboard, Public Reports and Engineering.
 - Copy Engineering's Elora portrait into the static website. Add horizontal/bottom fades, reduced opacity on narrow screens and a 620px minimum hero height above the tablet breakpoint. Retain content-sized mobile heroes and the demo screenshot preview.
 - Vertically centre shorter desktop hero content within that space; longer content expands naturally and mobile keeps its normal flow.
-- Bring the public technical summaries up to date and add an October implementation supplement to the prior-art archive. Preserve earlier dates, recorded results and unresolved historical verification gaps. This source update is prepared locally for deployment.
+- Bring the public technical summaries up to date and add an October implementation supplement to the prior-art archive. Preserve earlier dates, recorded results and unresolved historical verification gaps. This source update awaits deployment.
 
 ## 2026-10-27 — Public work directory and contribution guides
 
@@ -79,7 +79,7 @@
 
 - Align the main website's public information pages with Engineering, Public Dashboard and Public Reports: framed layout, left navigation, teal-to-blue headings, restrained cards and compact controls.
 - Add shared public-evidence links and current-page navigation semantics. Retain the mobile Menu disclosure and check narrow layouts, documentation loading and memory-example keyboard controls locally.
-- Refresh cookie-policy colours to match. This is a static website update prepared locally; publication uses the existing website deployment process.
+- Refresh cookie-policy colours to match. Publication uses the existing website deployment process.
 
 ## 2026-10-16 — Memory, Recall & Evidence and technical refresh
 
@@ -366,12 +366,12 @@ Context: these updates were part of the wider push to keep Elora research-first 
 - Expanded changelog coverage for Runtime State and public proof surfaces that show bounded learning progression without exposing operator content.
 
 ## 2026-05-06
-- Synced public-safe Engine changelog (`demo/content/CHANGELOG_ENGINE.md`) with latest 0.2.0 release-line milestones through:
+- Updated the public Engine Changelog with these 0.2.0 release milestones:
   - `2026-05-01` refresh-governance and runtime-observability safeguards,
   - `2026-05-02` research queue self-heal and bounded view-cache behavior,
   - `2026-05-05` state-adapter migration and role/disclosure hardening,
   - `2026-05-06` ERIS runtime-intelligence and Curiosity queue governance milestones.
-- Synced public LLM changelog (`demo/content/CHANGELOG_LLM.md`) to the latest line through `0.21 (2026-05-06)`.
+- Updated the LLM Plugin Changelog through version 0.21 (6 May 2026).
 - Added governance/prior-art chronology updates to public Technical Disclosure page, including current chronology extension through early May milestones.
 - Added new public Gallery route and image-carousel walkthrough surface for engine snapshots and contextual feature narration.
 - Paused Model Exams public demo entry points and shifted walkthrough priority to Governance Replay + Research Dashboard/report flows.
@@ -384,7 +384,7 @@ Context: these updates were part of the wider push to keep Elora research-first 
 - Completed tokenization cleanup for maintainability:
   - centralized repeated colors, borders, and elevation values into semantic CSS tokens,
   - reduced one-off style drift risk across website and engine-facing demo surfaces.
-- Added theme reference notes: `demo/content/THEME_NOTES.md`.
+- Added Elora Theme Notes (Public Demo + Replay Surfaces).
 - Synced website research/disclosure language to the then-current platform positioning.
 - Added public-safe milestone coverage for latest `v0.2.0` engine advances (`2026-04-26`, `2026-04-27`, `2026-04-28`):
   - Pattern Analysis learning surfaces, transition visibility, and model-profile trend capture,
@@ -392,7 +392,7 @@ Context: these updates were part of the wider push to keep Elora research-first 
   - Adaptive Cache CPU-readiness/resource-pressure controls,
   - Observer routing/scoring/alignment visibility,
   - Echo learned threshold profile integration and CORE stability-envelope outputs.
-- Updated public LLM changelog (`demo/content/CHANGELOG_LLM.md`) to latest release line through `0.17`.
+- Updated the LLM Plugin Changelog through version 0.17.
 - Refreshed ChatGPT engine status snapshot (`ELORA_ENGINE_STATUS_SNAPSHOT.json`) to align with current changelog state and active research priorities.
 
 ## 2026-04-25

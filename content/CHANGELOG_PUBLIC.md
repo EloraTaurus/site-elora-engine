@@ -1,5 +1,87 @@
 # Public Changelog
 
+### 2026-12-03 — Ticket assessment history and read-only discovery
+
+- Reviewers can revisit a ticket recommendation and its earlier versions. Reading a ticket or receiving a recommendation grants no new task authority.
+
+### 2026-12-03 — Offline study of missing tool declarations
+
+- An offline study explored whether earlier ticket evidence could help flag a missing tool declaration. The study establishes a comparison method; its results do not establish a production accuracy figure.
+
+### 2026-12-02 — Reviewed ticket drafts and guided discovery
+
+- The workspace demo lets visitors follow a draft ticket into review. The sample workflow illustrates where a person reviews the proposal.
+
+### 2026-12-01 — Context for Agent approvals and blocked tasks
+
+- Reviewers can see why an Agent task is blocked and which request needs attention. A live check demonstrated discovery of the guidance; the check ended before execution.
+
+### 2026-11-29 — Android task review and runtime observation
+
+- The Android prototype shows how a reviewer opens a ticket and checks a proposed task. The emulator example uses sample data and records its decision on the device.
+
+### 2026-11-27 — Tracing a lease from approval to use
+
+- Reviewers can follow what an Agent requested, what was approved and whether a matching use was recorded. The end-to-end filing trace was verified in an isolated test.
+
+### 2026-11-24 — Individual task sign-off and scoped reads
+
+- A reviewer can assess one proposed task while leaving other work pending. The attachment-listing trial was isolated and concerned read access only.
+
+### 2026-11-23 — Ticket evidence read after an owner grant
+
+- A disposable-ticket pilot recorded a denial followed by one permitted read after owner approval. The observation applies to that ticket and operation.
+
+### 2026-11-22 — Closure worker memory, Task Leases and Agent ticket Provenance
+
+- Elora’s Task Leases history shows who received a lease, which ticket it covered and what happened when it was used. Agent ticket Provenance brings the approval and recorded attempts together so a reviewer can see when a retry succeeded.
+- Worker activity makes it clearer how much memory Elora observed during a closure run. The changes were checked on isolated test tickets.
+
+### 2026-11-22 — Automatic closure per Agent and ticket queue ordering
+
+- Owners can enable automatic closure separately for each agent. Once an assigned ticket has passed screening and received human closure sign-off, the worker can close it and leave a lease record for that ticket.
+- Replying on a sub-ticket moves it up the owner’s latest-updated list. Its parent and siblings keep their own activity dates.
+
+### 2026-11-22 — Dashboard status wheel and ticket report calculations
+
+- Every task status with a count has its own slice on the dashboard wheel. When space is tight, open “Other” in the legend to see the remaining labels, counts and percentages.
+- In the ticket PDF and HTML preview, look directly under the first colour-coded Agent journey diagram to see how the denied, held and permitted percentages were calculated for the full snapshot.
+
+### 2026-11-21 — On-demand CORE model profiles
+
+- The CORE Models page opens with a list of recorded models. Reviewers with detail access can load the profile they want and retry a panel if it fails to load.
+
+### 2026-11-21 — Agent journey diagrams and workspace pages
+
+- Locally tested ticket reports make an Agent’s activity easier to follow. The preview and PDF show recorded calls in order, with green for permitted, amber for held and red for denied. Each call has a written label too.
+- The full report can also show flowcharts supplied with the ticket. Opening an individual Agent’s workspace now shows the selected page without unrelated account forms.
+
+### 2026-11-21 — Agent permission to close tickets
+
+- A live test confirmed that an agent needed the owner's Workspace grant to close a ticket already signed off for closure.
+- Batch sign-off and closure have been tested locally. The Project Board update groups tickets awaiting closure and keeps a decision record for each ticket. Deployment is pending.
+
+### 2026-11-21 — Ticket images and task acceptance
+
+- Two ticket design references cleared scanning and were available without uploading them again. The image limit is now 5 MiB per reference.
+- The ticket list now preserves the human-accepted task count after closure.
+
+### 2026-11-20 — CORE ML and Buckets page reads
+
+- The ML and Buckets pages load the information needed for the section being viewed. Older repositories show when a bucket count was never recorded.
+
+### 2026-11-20 — Owner intake review and final Agent work reports
+
+- Owners can review held tickets in the Helpdesk and release the revision they inspected. Agents submit their final task evidence and completion report together for human review.
+
+### 2026-11-20 — Ticket intake screening
+
+- A live synthetic trial verified the publication hold and subsequent owner release. The ticket, Project Board and case report agreed on the intake decision and rule-match count. The proposed task still awaited approval.
+
+### 2026-11-18 — Project Board hierarchy and ticket review
+
+- The Project Board groups hierarchy editing with ticket progress. Reviewers can also select several pending priority recommendations and save their decisions together.
+
 ### 2026-11-18 — Shared Project Board and human-reviewed Agent work
 
 - Refresh the public website through 18 November within Engine 0.2.11. The planned 0.3.0 milestone still requires the agreed Agent workflows and deployed acceptance.
@@ -51,18 +133,18 @@
 - Share one dependency-free implementation-source counting policy between the Dashboard and Engineering Portfolio. Count only Engine implementation files; exclude configuration/datasets, tests, documentation, exports/publications, generated files and vendor/minified assets. Skip symlinks and retain streamed line counting.
 - Label the Dashboard cards Engine source files / Engine source lines, explain comments/blanks and installed-snapshot scope, and invalidate cached counts from the old policy. Configuration and data are not folded into the implementation headline. Refresh the independent portfolio snapshot and publication; no live deployment.
 
-### 2026-11-02 — Engine-only portfolio source count — prepared locally
+### 2026-11-02 — Engine-only portfolio source count
 
 - Replace the broad checkout/configuration metric with versioned Engine implementation-source counting. Exclude JSON/data/configuration, tests, fixtures, docs, generated reports/publications, vendored/minified libraries and separate projects. Keep comments and blanks explicit in the new Engine source lines label.
 - Refresh the independent Architecture snapshot to 445,649 physical lines in 1,344 files. Preserve module/datastore catalogue semantics; the old whole-checkout total is not comparable. Regenerate the publication without changing inventory evidence, review scores or runtime build tracking. No live deployment.
 
-### 2026-11-02 — Portfolio evidence refresh and timeline repair — prepared locally
+### 2026-11-02 — Portfolio evidence refresh and timeline repair
 
 - Document the synthetic Agent Task Manager plan/step review mechanism and eFed's read-only development projection; expand existing connector and account-ownership entries. The mechanism catalogue is 144 records: 112 Engine, 28 eFed and four WordPress. Four external contributions remain separate.
 - Retain source bindings and scoped local verification: 62 Engine tests plus copied-database eFed account/development fixtures. Preserve missing-dependency diagnostics, experimental limits, existing dates and the unchanged claim-review sprint/profile scores. No live deployment or independent-verification claim.
 - Make the timeline focused and newest-first, enable earliest/latest sorting, separate date/project/title layout, add month counts and expandable history, keep unknown dates last and support a direct link. Regenerate the independent publication.
 
-### 2026-11-02 — Open Source / Research Contributions — prepared locally
+### 2026-11-02 — Open Source / Research Contributions
 
 - Add a dedicated portfolio sidebar page with three credited AEGIS design discussions and the credited Sovereign Memory Layer code-reading review. Link public evidence and the checked results commit; distinguish discussion input and observations from later specification work, implementation, fixes and measurements.
 - Record dates and explicit attribution limits in shared structured data. Keep contribution records separate from mechanism counts, profile scores and the frozen review sprint. Regenerate the publication; no live deployment or new independent-verification claim.
@@ -136,7 +218,7 @@ Development scope: `2026-10-26` onward. Release band assigned on `2026-10-29`; t
 ### 2026-10-27 — Consistent design across public Elora websites
 
 - Bring the main website's public pages into the Engineering, Dashboard and Public Reports design family, with a framed layout, desktop sidebar, mobile menu and consistent headings, cards and controls.
-- Add direct links to the public engineering and evidence surfaces. Preserve the existing guides and interactive examples; this website update is prepared locally for publication.
+- Add direct links to the public engineering and evidence surfaces. Preserve the existing guides and interactive examples; this website update awaits publication.
 
 ### 2026-10-26 — Consistent public dashboard and evidence library
 
@@ -144,7 +226,7 @@ Development scope: `2026-10-26` onward. Release band assigned on `2026-10-29`; t
 - Surface recorded examination results, examined Engine versions and run dates where retained; distinguish run timing from report export/publication and preserve missing historical values.
 - Improve interactive compressed report previews while preserving original evidence downloads. Update the engineering catalogue without implying live deployment, certification or independent verification of report claims.
 
-### 2026-10-26 — External research Agent integration — prepared locally
+### 2026-10-26 — External research Agent integration
 
 - Prepare an OAuth-protected MCP trial so external assistants can use Elora's governed tools while retaining their own inference provider. Each Agent has a separate identity and explicitly delegated access.
 - Start with read-only synthetic evidence and a connection tester. Comparing approved research, drafting bespoke reports, rendering and publication are planned stages with independent permission gates.
@@ -161,13 +243,13 @@ Development scope: `2026-10-26` onward. Release band assigned on `2026-10-29`; t
 
 Development scope: `2026-09-23` to `2026-10-25` (band end assigned retrospectively on `2026-10-29`). Release band assigned on `2026-10-06`; historical execution versions remain unchanged. The 6 October release selection remains historical; actual execution/deployment versions are established separately by retained build records.
 
-### 2026-10-22 — Late Engine/eFed engineering inventory refresh — prepared locally
+### 2026-10-22 — Late Engine/eFed engineering inventory refresh
 
 - Add experimental bounded recall and Adaptive Working Knowledge entries plus eFed federation-scoped access; expand existing dashboard, replay, migration, booking and execution mechanisms. Group related variants instead of counting each as a new system. The combined catalogue is 140 entries: 109 Engine, 27 eFed and four WordPress.
 - Retain hashed source/test evidence, including 123 Engine tests, 14 migration tests, 274 eFed PHP checks and local HTTP permission/workflow checks. Keep experimental negative/tied results, uncommitted prototype scope and old-report revision limits explicit. Existing database captures do not corroborate today's live rollout.
 - Regenerate private/public inventory outputs and include experimental integration scopes in In Development. Preserve the 98-entry review sprint, nine scoped browser observations, zero adjudications and previous profile scores. No live deployment or independent verification added.
 
-### 2026-10-22 — Portfolio search and sharing metadata — prepared locally
+### 2026-10-22 — Portfolio search and sharing metadata
 
 - Generate page title, description, canonical URL and Open Graph/large-image social metadata in initial HTML from the shared portfolio source, reusing the existing Elora background artwork. Include the visible introduction before JavaScript loads.
 - Permit indexing only for the successful portfolio landing page and share artwork; keep APIs, errors and Public Reports excluded and preserve CSP/framing protections. Server header changes require the Engine update/restart alongside the generated publication. No server deployment or external search/share validation performed.
@@ -270,7 +352,7 @@ Development scope: `2026-09-23` to `2026-10-25` (band end assigned retrospective
 
 ### 2026-10-08 — Clearer engineering evidence
 
-- Add a dated AI-assisted Live System Review, scoped observation/source tags and a reproducible claim-review process. Show review completion out of 100% separately from observation coverage, with stage status and outstanding work. Initial full adjudication coverage is 0/98; nine mechanisms have scoped live observations. Completion does not mean claims passed or were independently certified. Updated publication is prepared locally, independently of Engine builds.
+- Add a dated AI-assisted Live System Review, scoped observation/source tags and a reproducible claim-review process. Show review completion out of 100% separately from observation coverage, with stage status and outstanding work. Initial full adjudication coverage is 0/98; nine mechanisms have scoped live observations. Completion does not mean claims passed or were independently certified. Publication is handled separately from Engine builds.
 
 - Add explicit supported claims, non-claims and evidence classifications to the portfolio, retaining historical observations and limitations. Source inspection, testing and runtime evidence remain separate from deployment and independent verification. Local checks pass; publication is pending.
 
